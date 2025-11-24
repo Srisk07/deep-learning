@@ -1,0 +1,12 @@
+ numpy
+ pandas 
+scikit-learn
+ matplotlib
+ tensorflow
+ torch
+ statsmodels
+ shap 
+prophet
+ tqdm
+ joblib
+# If prophet install fails, use: pip install prophet
